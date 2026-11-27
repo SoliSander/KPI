@@ -1,0 +1,4 @@
+ALTER TABLE dimcreator
+ALTER COLUMN creator TYPE TEXT;
+ALTER TABLE dimassignee
+ALTER COLUMN assignee TYPE TEXT;

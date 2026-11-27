@@ -12,3 +12,7 @@ ALTER TABLE facttable
 ADD CONSTRAINT fk_facttable_ticket_type
 FOREIGN KEY (ticket_type)
 REFERENCES dimtickettype(id);
+
+CREATE UNIQUE INDEX ux_dimtickettype_ticket_type
+ON dimtickettype (LOWER(ticket_type))
+WHERE ticket_type IS NOT NULL;
